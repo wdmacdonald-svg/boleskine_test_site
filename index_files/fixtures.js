@@ -1,20 +1,15 @@
 var fixtureData = {
-    "last_updated": "2026-11-29T13:53:14+00:00",
+    "last_updated": "2026-11-29T17:10:27+00:00",
     "fixtures": {
-        "has_fixture": true,
-        "home_team": "Strathglass",
-        "away_team": "Lochcarron",
-        "date_formatted": "Thursday, December 31st",
-        "time_formatted": "2:30 PM BST",
-        "location_formatted": "Cannich Sports &amp; Recreation Pk, Cannich, IV4 7LJ (A)"
+        "has_fixture": false
     },
     "results": {
         "has_result": true,
-        "home_team": "Lochaber",
-        "away_team": "Lochcarron",
-        "home_score": "P",
-        "away_score": "P",
+        "home_team": "Kilmallie",
+        "away_team": "Boleskine",
+        "home_score": "3",
+        "away_score": "0",
         "boleskine_scorers": [],
-        "date_formatted": "Saturday, October 24th"
+        "date_formatted": "Saturday, September 26th"
     }
 };
