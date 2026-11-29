@@ -1,5 +1,5 @@
 var fixtureData = {
-    "last_updated": "2026-11-29T04:40:30+00:00",
+    "last_updated": "2026-11-29T13:53:14+00:00",
     "fixtures": {
         "has_fixture": true,
         "home_team": "Strathglass",
