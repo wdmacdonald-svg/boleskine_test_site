@@ -1,5 +1,5 @@
 var fixtureData = {
-    "last_updated": "2026-12-13T10:52:00+00:00",
+    "last_updated": "2026-12-14T02:16:23+00:00",
     "fixtures": {
         "has_fixture": false
     },
